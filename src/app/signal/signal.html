@@ -1,0 +1,18 @@
+<div class="signal-container">
+
+  <!-- Arrow Pointer -->
+  <div class="arrow-pointer" [ngClass]="color"></div>
+
+<div class="signal-box">
+  <div class="light red" [ngClass]="{ active: color === 'red' }"></div>
+  <div class="light yellow" [ngClass]="{ active: color === 'yellow' }"></div>
+  <div class="light green" [ngClass]="{ active: color === 'green' }"></div>
+</div>
+
+<div class="pole"></div>
+<div class="base"></div>
+ 
+
+<button (click)="nextLight()">🔄Next Light</button>
+
+</div>
